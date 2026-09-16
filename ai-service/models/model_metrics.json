@@ -1,0 +1,33 @@
+{
+  "dataset_samples": 6000,
+  "features": [
+    "station_id",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "total_ports",
+    "fast_ratio",
+    "price_per_kwh",
+    "current_occupancy",
+    "occupancy_rate"
+  ],
+  "wait_time_model": {
+    "algorithm": "GradientBoostingRegressor",
+    "mae": 2.23,
+    "rmse": 3.09,
+    "r2_score": 0.9681
+  },
+  "occupancy_model": {
+    "algorithm": "RandomForestRegressor",
+    "r2_score": 1.0
+  },
+  "congestion_model": {
+    "algorithm": "RandomForestClassifier",
+    "accuracy": 0.9958,
+    "classes": [
+      "HIGH",
+      "LOW",
+      "MEDIUM"
+    ]
+  }
+}
